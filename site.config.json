@@ -1,0 +1,4 @@
+{
+  "url": "",
+  "nota": "Poner acá el dominio final, por ejemplo https://midominio.com (sin barra al final) y correr npm run build. Hace falta para que la imagen aparezca al compartir el link."
+}
